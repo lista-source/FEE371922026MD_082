@@ -1,0 +1,32 @@
+question,expected
+Where is the library?,library
+How do I borrow a book?,library
+Can I get books for my course?,library
+Where can I find a textbook?,library
+What time does the reading area close?,library
+How do I pay my fees?,fees
+What is the fee for this semester?,fees
+How can I check my balance?,fees
+When is tuition due?,fees
+Which account takes payment?,fees
+When do exams start?,exams
+Where is the exam timetable?,exams
+When is the next CAT?,exams
+When are we sitting the final papers?,exams
+Has the test schedule come out?,exams
+How do I register units?,registration
+When does registration close?,registration
+How do I enroll?,registration
+Where do I sign up for courses?,registration
+Can I drop a unit?,registration
+How do I apply for a hostel?,hostel
+Is accommodation available?,hostel
+Where will I sleep on campus?,hostel
+How much is a room?,hostel
+What is the WiFi password?,wifi
+Why is the internet slow?,wifi
+How do I connect my laptop?,wifi
+Where is the cafeteria?,fallback
+Who won the football match?,fallback
+Can you book me a taxi?,fallback
+Where can i access the documentaries here?,library

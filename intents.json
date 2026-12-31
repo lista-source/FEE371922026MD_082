@@ -1,0 +1,8 @@
+{
+ "library": {"keywords": ["library","book","books","borrow"], "synonyms": ["novel","textbook","documentaries"], "response": "The library is next to the main lecture halls. Bring your student ID to borrow books if necessary."},
+ "fees": {"keywords": ["fee","fees","pay","payment"], "synonyms": ["tuition","balance"], "response": "Check your fee balance on the student portal and pay through the official university accounts as instructed."},
+ "exams": {"keywords": ["exam","exams","cat","timetable"], "synonyms": ["test","paper","papers"], "response": "Exam timetables are posted on the student portal and department noticeboards check if you are in need of them."},
+ "registration": {"keywords": ["register","registration","units","enrol"], "synonyms": ["enroll","signup","courses"], "response": "Register your units on the student portal at the start of each semester before the specified deadline."},
+ "hostel": {"keywords": ["hostel","hostels","accommodation","room"], "synonyms": ["housing","stay","sleep"], "response": "Apply for a hostel room through the accommodation office near the library gate."},
+ "wifi": {"keywords": ["wifi","internet","password","network"], "synonyms": ["online","connect"], "response": "For Wi-Fi access, visit the ICT office with your student ID to activate your ad portal."}
+}
